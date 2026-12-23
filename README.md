@@ -55,7 +55,6 @@ I enjoy learning new technologies, solving challenging problems, and continuousl
   </a>
 </p>
 
-
 <div align="center">
 
 <p align="center">
